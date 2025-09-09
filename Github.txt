@@ -1,0 +1,32 @@
+GitHub es una plataforma en línea que permite almacenar, gestionar y colaborar en proyectos de software utilizando Git, un sistema de control de versiones.
+
+En otras palabras, GitHub es como una red social para programadores, pero en lugar de compartir fotos o estados, se comparten repositorios de código.
+
+🔑 Características principales de GitHub:
+
+Repositorios: Espacios donde se guarda el código de un proyecto junto con su historial de cambios.
+
+Control de versiones (con Git): Permite llevar un registro de todas las modificaciones hechas al código, volver a versiones anteriores y trabajar en paralelo sin perder información.
+
+Colaboración: Varios desarrolladores pueden trabajar en el mismo proyecto al mismo tiempo, proponer cambios y revisarlos mediante pull requests.
+
+Documentación: Cada proyecto puede incluir guías, manuales y archivos de explicación como el famoso README.md.
+
+Comunicación: Ofrece herramientas como issues (para reportar errores o sugerir mejoras) y discussions.
+
+Integraciones: Se conecta con otras herramientas para pruebas automáticas, despliegues en la nube, seguimiento de tareas, etc.
+
+📌 Ejemplo sencillo:
+Imagina que tú y tus compañeros crean un software. En GitHub suben el proyecto y cada uno puede:
+
+Descargarlo (clonarlo).
+
+Trabajar en una parte del código.
+
+Subir sus cambios.
+
+Revisar y aceptar las modificaciones de los demás.
+
+Así, todos ven el progreso y evitan perder información o sobrescribir el trabajo de otro.
+
+👉 ¿Quieres que te haga una comparación sencilla entre Git y GitHub?
